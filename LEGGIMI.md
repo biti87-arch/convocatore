@@ -19,3 +19,6 @@ Le meccaniche delle evoluzioni (attacchi, costi speciali, requisiti) sono nella 
 
 ## Decisioni di design
 Vedi `Convocatore_app_design_v1.md` (decisioni A–L, archetipi, correzioni ai sorgenti).
+
+## Licenza
+Si può scaricare, usare e modificare gratuitamente; il programma e i testi originali non si possono vendere. Le regole di gioco sono distribuite con la Open Game License 1.0a. Dettagli in [LICENZE.md](LICENZE.md), testo completo in [OGL.md](OGL.md).
